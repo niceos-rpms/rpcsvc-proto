@@ -1,0 +1,104 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:thkukuk:rpcsvc-proto:*:*:*:*:*:*:*:*",
+      "reason": "github thkukuk/rpcsvc-proto"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:rpcsvc-proto:rpcsvc-proto:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "Provides": [
+      "rpcgen = 1.4.4-1"
+    ],
+    "Requires": [
+      "rpcsvc-proto = 1.4.4-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/rpcsvc-proto@1.4.4-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "5b14f7973013f0c4c88f78cb370eaf9579001859eb357038deecef07ea67da0d",
+  "metadata_format": 2,
+  "package_dir": "rpcsvc-proto",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/rpcsvc-proto.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "rpcsvc-proto-1.4.4.tar.xz",
+        "gost12": "ab4420567b79a1ddbfc9b4a55cbbec7ecf419b7a4dbe12bee11b2bebdf762b91",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "rpcsvc-proto-1.4.4.tar.xz",
+        "remote_url": "https://github.com/thkukuk/rpcsvc-proto/releases/download/v1.4.4/rpcsvc-proto-1.4.4.tar.xz",
+        "sha256": "81c3aa27edb5d8a18ef027081ebb984234d5b5860c65bd99d4ac8f03145a558b",
+        "size": 168648,
+        "token": "https://github.com/thkukuk/rpcsvc-proto/releases/download/v1.4.4/rpcsvc-proto-1.4.4.tar.xz",
+        "wanted": "rpcsvc-proto-1.4.4.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.4.4-1",
+    "gost12": "1bcb2936aebaa142607343dcde899274ea8c28aa2bb621267d16175cfdc079d6",
+    "license": "BSD-3-Clause",
+    "name_tag": "rpcsvc-proto",
+    "preprocessed_sha256": "700fa96ad5ee3af88a85525c99cdc5a4ba55d7d0228957265418cbfefce85148",
+    "release": "1",
+    "sha256": "41f0dfaf68856ad242d0f54c0f96a8418bfd1b4bddbdd51766bd672a12fa6492",
+    "summary": "Protocols and data type definitions for remote procedure calls",
+    "url": "https://github.com/thkukuk/rpcsvc-proto",
+    "version": "1.4.4"
+  },
+  "upstream_hints": {
+    "github": [
+      "thkukuk/rpcsvc-proto"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

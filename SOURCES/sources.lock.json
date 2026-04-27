@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "rpcsvc-proto-1.4.4.tar.xz",
+      "gost12": "ab4420567b79a1ddbfc9b4a55cbbec7ecf419b7a4dbe12bee11b2bebdf762b91",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "rpcsvc-proto-1.4.4.tar.xz",
+      "remote_url": "https://github.com/thkukuk/rpcsvc-proto/releases/download/v1.4.4/rpcsvc-proto-1.4.4.tar.xz",
+      "sha256": "81c3aa27edb5d8a18ef027081ebb984234d5b5860c65bd99d4ac8f03145a558b",
+      "size": 168648,
+      "token": "https://github.com/thkukuk/rpcsvc-proto/releases/download/v1.4.4/rpcsvc-proto-1.4.4.tar.xz",
+      "wanted": "rpcsvc-proto-1.4.4.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "rpcsvc-proto",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.4.4-1",
+    "name": "rpcsvc-proto",
+    "release": "1",
+    "version": "1.4.4"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "rpcsvc-proto.spec",
+    "gost12": "1bcb2936aebaa142607343dcde899274ea8c28aa2bb621267d16175cfdc079d6",
+    "preprocessed_sha256": "700fa96ad5ee3af88a85525c99cdc5a4ba55d7d0228957265418cbfefce85148",
+    "sha256": "41f0dfaf68856ad242d0f54c0f96a8418bfd1b4bddbdd51766bd672a12fa6492"
+  }
+}
